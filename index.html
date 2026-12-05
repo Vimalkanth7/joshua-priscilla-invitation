@@ -35,7 +35,7 @@ q{quotes:none;text-wrap:balance}
 /* two languages in one page: the switch just hides the other one */
 html[data-lang=en] .ta{display:none!important}
 html[data-lang=ta] .en{display:none!important}
-.ta{font-family:'Noto Serif Tamil','Latha',serif;letter-spacing:0!important;text-transform:none!important;line-height:1.5}
+.ta{font-family:'Noto Serif Tamil','Latha',serif;font-weight:600;letter-spacing:0!important;text-transform:none!important;line-height:1.5}
 .lab{font-family:Jost,sans-serif;font-weight:500;font-size:3.1cqw;letter-spacing:.3em;text-transform:uppercase;margin:0}
 .rule{display:flex;align-items:center;justify-content:center;gap:2.4cqw;color:var(--gold);margin:0}
 .rule i{display:block;width:12cqw;height:1px;background:currentColor;opacity:.8}
@@ -57,6 +57,7 @@ html[data-lang=ta] .en{display:none!important}
 .fit>*{pointer-events:auto}
 /* animated mode: one pinned stage; scenes are layered and revealed through soft-edged masks */
 .anim .frame{height:100svh}
+html.anim,html.anim body{touch-action:none;overscroll-behavior:none}
 .anim .scene{position:absolute;inset:0;height:auto}
 .anim .scene:not(.sc0){will-change:transform,opacity;visibility:hidden}
 .anim .cuew{display:flex}
@@ -86,34 +87,30 @@ html[data-lang=ta] .names .en{display:none}
 .sc1 .copy{bottom:5%;gap:2.4cqw}
 .sc1 .big{margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:5.1cqw;line-height:1.22;color:var(--ink)}
 .sc1 .big b{font-style:normal;font-weight:600;letter-spacing:.06em;color:var(--gold-dk)}
-.sc1 .big.ta{font-style:normal;font-size:4.2cqw;line-height:1.6}
+.sc1 .big.ta{font-style:normal;font-size:4.3cqw;line-height:1.6;font-weight:700;color:#1F1810}
 .nm2{margin:.6cqw 0 0;display:flex;flex-direction:column;align-items:center;gap:.4cqw}
 .nm2 .n{font-family:'Pinyon Script',cursive;font-size:9.8cqw;line-height:1.1;color:var(--navy);white-space:nowrap}
 .nm2 .n small{font:600 3.4cqw/1 Jost,sans-serif;letter-spacing:.14em;color:var(--gold-dk);margin-left:1.4cqw}
 .nm2 .w{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:5cqw;color:var(--gold-dk)}
-.nm2 .n.ta{font-weight:600;font-size:6.6cqw;line-height:1.35}
+.nm2 .n.ta{font-weight:700;font-size:6.8cqw;line-height:1.35;color:#1B2740}
 .nm2 .n.ta small{font-size:3.2cqw}
 
 /* ---------- 2 · the floral page : parents ---------- */
 .sc2{background:#fff;color:var(--ink)}
 .sc2 .bg{object-position:50% 40%}
-.sc2 .copy{justify-content:center;gap:1.8cqw;padding:0 12cqw}
-.sc2 .copy{top:20.5%;height:37%}
-.sc2 .nmb{margin:0;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:6.2cqw;line-height:1.1;color:var(--navy)}
-.sc2 .nmb small{font:600 3.2cqw/1 Jost,sans-serif;letter-spacing:.14em;color:var(--gold-dk);margin-left:1.2cqw}
-.sc2 .job{margin:0;font:500 3.3cqw/1.35 Jost,sans-serif;color:#5A4D3C}
-.sc2 .par{margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:4.5cqw;line-height:1.25;color:var(--ink)}
-.sc2 .wth{margin:1.4cqw 0;font-family:'Pinyon Script',cursive;font-size:9.5cqw;line-height:1;color:var(--gold-dk)}
-.sc2 .ta.par,.sc2 .ta.nmb,.sc2 .ta.job{font-style:normal}
-.sc2 .ta.par{font-size:3cqw;line-height:1.5;font-weight:500}
-.sc2 .ta.nmb{font-size:4.5cqw;font-weight:700}
-.sc2 .ta.job{font-size:3.1cqw}
-.sc2 .blk{display:flex;flex-direction:column;align-items:center;gap:1cqw}
-html[data-lang=ta] .sc2 .copy{padding:0 9cqw}
-html[data-lang=ta] .sc2 .copy{top:21.5%;height:35%;padding:0 12cqw}
+.sc2 .copy{top:30.5%;height:24%;padding:0 6cqw;justify-content:center}
+.sc2 .blk{width:100%;display:flex;flex-direction:column;align-items:center;gap:1.4cqw;background:rgba(255,255,255,.93);border:1px solid rgba(184,145,63,.5);border-radius:5cqw;padding:4.6cqw 5cqw 4.2cqw;box-shadow:0 12px 32px rgba(90,70,30,.2)}
+.sc2 .nmb{margin:0;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:6.6cqw;line-height:1.1;color:var(--navy)}
+.sc2 .nmb small{font:700 3.3cqw/1 Jost,sans-serif;letter-spacing:.14em;color:var(--gold-dk);margin-left:1.2cqw}
+.sc2 .job{margin:0;font:600 3.4cqw/1.35 Jost,sans-serif;color:#4A3E2E}
+.sc2 .par{margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:4.7cqw;line-height:1.25;color:#2A2118}
+.sc2 .wth{margin:0;font-family:'Pinyon Script',cursive;font-size:8.6cqw;line-height:1;color:var(--gold-dk)}
+.sc2 .ta.par{font-style:normal;font-size:3.5cqw;line-height:1.6;font-weight:600;color:#1F1810}
+.sc2 .ta.nmb{font-size:5.4cqw;font-weight:700;line-height:1.3}
+.sc2 .ta.nmb small{font-size:3.3cqw}
 
 /* ---------- 3 · the candle aisle : verse ---------- */
-.sc3 .veil{background:linear-gradient(180deg,rgba(25,15,5,.32) 0%,rgba(25,15,5,0) 24%,rgba(25,15,5,.1) 46%,rgba(25,15,5,.84) 100%)}
+.sc3 .veil{background:linear-gradient(180deg,rgba(25,15,5,.32) 0%,rgba(25,15,5,0) 24%,rgba(25,15,5,.2) 44%,rgba(25,15,5,.9) 72%,rgba(25,15,5,.94) 100%)}
 .sc3 .copy{bottom:8%;gap:3.2cqw}
 .sc3 q{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:8.2cqw;line-height:1.12;color:#FFF8EA;text-shadow:0 2px 18px rgba(0,0,0,.85),0 0 3cqw rgba(0,0,0,.5)}
 .sc3 q.ta{font-style:normal;font-size:6.2cqw;line-height:1.45}
@@ -123,7 +120,7 @@ html[data-lang=ta] .sc2 .copy{top:21.5%;height:35%;padding:0 12cqw}
 
 /* ---------- 4 · rings : the date ---------- */
 .sc4 .veil{background:linear-gradient(180deg,rgba(28,17,8,.45) 0%,rgba(28,17,8,.1) 45%,rgba(28,17,8,0) 60%)}
-.glass{background:linear-gradient(180deg,rgba(40,26,12,.58),rgba(40,26,12,.46));border:1px solid rgba(235,213,154,.7);border-radius:6cqw;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.glass{background:linear-gradient(180deg,rgba(38,25,12,.84),rgba(38,25,12,.78));border:1px solid rgba(235,213,154,.7);border-radius:6cqw;-webkit-box-shadow:0 20px 50px rgba(0,0,0,.4)}
 .sc4 .bg{object-position:50% 100%}
 .sc4 .glass{top:9%;left:6cqw;right:6cqw;padding:6.5cqw 5cqw 5.5cqw;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2.2cqw;color:var(--ivory)}
 .sc4 .lab{color:var(--gold-hi);font-weight:600}
@@ -149,15 +146,15 @@ html[data-lang=ta] .sc2 .copy{top:21.5%;height:35%;padding:0 12cqw}
 .sc5 .lab{color:var(--gold-dk);font-weight:600}
 .sc5 .lab.ta{font-size:3.8cqw}
 .sc5 .when{margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:6.2cqw;line-height:1.2;color:var(--ink)}
-.sc5 .when.ta{font-style:normal;font-size:4.6cqw}
+.sc5 .when.ta{font-style:normal;font-size:4.7cqw;font-weight:700;color:#1F1810}
 .sc5 h2{margin:0;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:8.4cqw;line-height:1.05;color:var(--navy)}
 .sc5 h2.ta{font-size:6.6cqw;font-weight:700}
 .sc5 .addr{margin:0;font:500 3.7cqw/1.45 Jost,sans-serif;color:#54483A}
-.sc5 .addr.ta{font:500 3.5cqw/1.65 'Noto Serif Tamil',serif}
+.sc5 .addr.ta{font:600 3.7cqw/1.65 'Noto Serif Tamil',serif;color:#241B11}
 .sc5 .rec{margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:4.8cqw;color:var(--gold-dk)}
-html[data-lang=ta] .sc5 .church{top:21%;height:35%}
+html[data-lang=ta] .sc5 .church{top:21%;height:33%}
 .sc5 .bus{margin:0;font:500 3.1cqw/1.5 Jost,sans-serif;color:#6B5E4D}
-.sc5 .bus.ta{font:500 3cqw/1.6 'Noto Sans Tamil',sans-serif}
+.sc5 .bus.ta{font:600 3.1cqw/1.6 'Noto Sans Tamil',sans-serif;color:#3F3426}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:2cqw;min-height:12.4cqw;padding:0 7cqw;border-radius:99px;border:1px solid var(--gold);font-family:Jost,'Noto Sans Tamil',sans-serif;font-weight:600;font-size:3.1cqw;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ink);background:linear-gradient(180deg,#F6E7B8,#E2C479 55%,#C49A45);box-shadow:0 8px 24px rgba(120,86,20,.3);cursor:pointer;-webkit-tap-highlight-color:transparent}
 .btn .ta{font-size:3.6cqw}
 .btn svg{width:4.6cqw;height:4.6cqw}
@@ -169,9 +166,9 @@ html[data-lang=ta] .sc5 .church{top:21%;height:35%}
 .sc6 .hd.ta{font-style:normal;font-size:4cqw}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:3.4cqw}
 .cols h3{margin:0 0 1.6cqw;font:600 2.6cqw/1.2 Jost,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-hi)}
-.cols h3.ta{font-size:3.4cqw;font-family:'Noto Sans Tamil',sans-serif}
+.cols h3.ta{font-size:3.6cqw;font-weight:700;font-family:'Noto Sans Tamil',sans-serif}
 .cols p{margin:0 0 .8cqw;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:3.7cqw;line-height:1.2;color:#FFF8EA}
-.cols p.ta{font-weight:500;font-size:3.2cqw;line-height:1.5}
+.cols p.ta{font-weight:600;font-size:3.4cqw;line-height:1.5;color:#fff}
 .cols p small{display:block;font:500 2.5cqw/1.2 Jost,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-hi)}
 .cols p small.ta{font-size:2.8cqw;font-family:'Noto Sans Tamil',sans-serif}
 .calls{display:flex;flex-direction:column;gap:1.6cqw;margin-top:2cqw}
@@ -183,7 +180,7 @@ html[data-lang=ta] .sc5 .church{top:21%;height:35%}
 .sc7 .lab{color:var(--gold-dk);font-weight:600;font-size:2.9cqw}
 .sc7 .lab.ta{font-size:3.6cqw}
 .sc7 .big{margin:0;font-family:'Pinyon Script',cursive;font-size:10.5cqw;line-height:1;color:var(--navy)}
-.sc7 .big.ta{font-family:'Noto Serif Tamil',serif;font-weight:700;font-size:6.2cqw}
+.sc7 .big.ta{font-family:'Noto Serif Tamil',serif;font-weight:700;font-size:6.2cqw;color:#1B2740}
 .sc7 .iru{margin:0;font:500 3.3cqw/1.2 'Noto Serif Tamil',serif;color:var(--gold-dk)}
 .sc7 .sharew{left:0;right:0;top:82.6%;display:flex;justify-content:center}
 .sc7 .sharew{position:absolute}
@@ -195,8 +192,8 @@ html[data-lang=ta] .sc5 .church{top:21%;height:35%}
 .anim #fx{display:block}
 q{text-wrap:balance}
 .tools{position:fixed;right:max(10px,env(safe-area-inset-right));top:calc(8px + env(safe-area-inset-top));z-index:9999;display:flex;flex-direction:row-reverse;gap:8px;align-items:center}
-#musicBtn{display:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--gold);background:rgba(251,246,236,.9);color:var(--ink);font-size:18px;line-height:1;cursor:pointer;-webkit-tap-highlight-color:transparent;backdrop-filter:blur(6px)}
-#langBtn{display:none;min-height:36px;padding:0 11px;border-radius:99px;border:1px solid var(--gold);background:rgba(251,246,236,.92);color:var(--ink);font:600 13px/1 Jost,'Noto Sans Tamil',sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent;backdrop-filter:blur(6px)}
+#musicBtn{display:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--gold);background:rgba(251,246,236,.9);color:var(--ink);font-size:18px;line-height:1;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+#langBtn{display:none;min-height:36px;padding:0 11px;border-radius:99px;border:1px solid var(--gold);background:rgba(251,246,236,.92);color:var(--ink);font:600 13px/1 Jost,'Noto Sans Tamil',sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent;}
 #langBtn b{opacity:.45;font-weight:600}
 html[data-lang=en] #langBtn .e,html[data-lang=ta] #langBtn .t{opacity:1;color:var(--gold-dk);font-weight:700}
 html[data-lang=en] #langBtn .t,html[data-lang=ta] #langBtn .e{opacity:.5}
@@ -209,7 +206,7 @@ html[data-lang=en] #langBtn .t,html[data-lang=ta] #langBtn .e{opacity:.5}
 .gd.l{clip-path:inset(0 50% 0 0);transform-origin:0 50%}
 .gd.r{clip-path:inset(0 0 0 50%);transform-origin:100% 50%}
 .gd::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,0),rgba(0,0,0,0))}
-.g-panel{position:absolute;left:6cqw;right:6cqw;bottom:4.5%;padding:5.5cqw 4cqw 5cqw;border-radius:6cqw;text-align:center;color:var(--ivory);background:linear-gradient(180deg,rgba(40,26,12,.66),rgba(40,26,12,.78));border:1px solid rgba(235,213,154,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 20px 50px rgba(0,0,0,.4);display:flex;flex-direction:column;align-items:center;gap:2.2cqw}
+.g-panel{position:absolute;left:6cqw;right:6cqw;bottom:4.5%;padding:5.5cqw 4cqw 5cqw;border-radius:6cqw;text-align:center;color:var(--ivory);background:linear-gradient(180deg,rgba(38,25,12,.82),rgba(38,25,12,.88));border:1px solid rgba(235,213,154,.7);-webkit-box-shadow:0 20px 50px rgba(0,0,0,.4);display:flex;flex-direction:column;align-items:center;gap:2.2cqw}
 .g-panel .lab{color:var(--gold-hi);font-weight:600;font-size:2.9cqw}
 .g-panel .lab.ta{font-size:3.6cqw}
 .g-names{font-family:'Pinyon Script',cursive;font-size:13cqw;line-height:1;color:#fff}
@@ -274,30 +271,30 @@ html[data-lang=en] #langBtn .t,html[data-lang=ta] #langBtn .e{opacity:.5}
     <p class="big rv en">With the abundant grace of the <b>ALMIGHTY GOD</b> we cordially solicit your esteemed presence with prayers and blessings on the joyous occasion of the marriage of</p>
     <p class="big rv ta">அன்புடையீர்,<br>தேவகிருபையால் 2027-ம் ஆண்டு ஜனவரி மாதம் 12-ம் தேதி (12.01.2027) செவ்வாய்க்கிழமை காலை 10.00 மணிக்கு</p>
     <div class="nm2 rv">
-      <span class="n en">D. Joshua Daniel<small>MSW.</small></span><span class="n ta">D. ஜோஸ்வா டேனியல்<small>MSW.,</small></span>
+      <span class="n en">D. Joshua Daniel<small>MSW.,</small></span><span class="n ta">D. ஜோஸ்வா டேனியல்<small>MSW.,</small></span>
       <span class="w en">with</span>
-      <span class="n en">D. Priscilla Mary<small>BPT.</small></span><span class="n ta">D. பிரிஸ்ஸில்லா மேரி<small>BPT.,</small></span>
+      <span class="n en">D. Priscilla Mary<small>BPT.,</small></span><span class="n ta">D. பிரிஸ்ஸில்லா மேரி<small>BPT.,</small></span>
     </div>
   </div>
 </section>
 
-<!-- 3 · floral page : the parents -->
+<!-- 3 · floral pages : the groom, then the bride -->
 <section class="scene sc2" id="s2" aria-label="Families">
   <div class="bgw"><img class="bg" src="assets/floral.webp" alt="Bride and groom beneath a wreath of cream flowers"></div>
-  <div class="fit"><div class="copy">
-    <div class="blk rv">
-      <p class="nmb en">D. Joshua Daniel<small>MSW.</small></p><p class="nmb ta">D. ஜோஸ்வா டேனியல் <small>MSW.,</small></p>
+  <div class="fit">
+    <div class="copy cA"><div class="blk rv">
+      <p class="nmb en">D. Joshua Daniel<small>MSW.,</small></p><p class="nmb ta">D. ஜோஸ்வா டேனியல் <small>MSW.,</small></p>
       <p class="job en">HR – Pricol Corporate Services</p>
       <p class="par en">S/o. (Late) E. Dennis Joy &amp; Mrs. D. Angel Joy, Udumalpet.</p>
       <p class="par ta">உடுமலை வட்டம், கௌஸ் காலனி,<br>(லேட்) எட்வர்ட் – திருமதி. பவுலினா அவர்களின் மகன்வழிப் பேரனும்,<br>(லேட்) அனந்தராஜ் – திருமதி. ஜோசப்பின் அவர்களின் மகள்வழிப் பேரனும்,<br>(லேட்) E. டென்னிஸ் ஜாய் – திருமதி. D. ஏஞ்சல் ஜாய் அவர்களின் புதல்வனுமான திருநிறைச்செல்வன்</p>
-    </div>
-    <p class="wth rv en">with</p>
-    <div class="blk rv">
-      <p class="nmb en">D. Priscilla Mary<small>BPT.</small></p><p class="nmb ta">D. பிரிஸ்ஸில்லா மேரி <small>BPT.,</small></p>
+    </div></div>
+    <div class="copy cB"><div class="blk rv">
+      <p class="wth en">with</p>
+      <p class="nmb en">D. Priscilla Mary<small>BPT.,</small></p><p class="nmb ta">D. பிரிஸ்ஸில்லா மேரி <small>BPT.,</small></p>
       <p class="par en">D/o. Mr. J. Dominic Savio &amp; Mrs. A. Nagomi, Amaravathi Nagar.</p>
       <p class="par ta">உடுமலை வட்டம், அமராவதி நகர்,<br>(லேட்) ஜோசப் – சகாயமேரி அவர்களின் மகன்வழிப் பேத்தியும்,<br>திருவாளர். ஆறுமுகம் – வள்ளியம்மாள் அவர்களின் மகள்வழிப் பேத்தியும்,<br>திரு. J. தோமினிக் சாவியோ – திருமதி. A. நகோமி அவர்களின் புதல்வியுமான திருவளர்ச்செல்வி</p>
-    </div>
-  </div></div>
+    </div></div>
+  </div>
 </section>
 
 <!-- 4 · candle-lit aisle : the verse -->
@@ -398,7 +395,7 @@ html[data-lang=en] #langBtn .t,html[data-lang=ta] #langBtn .e{opacity:.5}
 <script id="inv-config" type="application/json">{
 "eventDate":"2027-01-12T10:00",
 "mapLink":"https://www.google.com/maps/place/VIVAAS+MAHAAL/data=!4m2!3m1!1s0x0:0x438b9463e85c6307",
-"shareText":"You are invited to the wedding of D. Joshua Daniel MSW. & D. Priscilla Mary BPT. – Tuesday, 12 January 2027, 10:00 a.m. onwards at Vivaas Mahal, Dhali Road, Anna Nagar, Bodipatti, Udumalpet. Reception follows at the same venue.",
+"shareText":"You are invited to the wedding of D. Joshua Daniel, MSW., & D. Priscilla Mary, BPT., – Tuesday, 12 January 2027, 10:00 a.m. onwards at Vivaas Mahal, Dhali Road, Anna Nagar, Bodipatti, Udumalpet. Reception follows at the same venue.",
 "callsGroom":["8098437233","9895590012"],
 "callsBride":["9486756528","9025167624"]
 }</script>
@@ -430,7 +427,7 @@ html[data-lang=en] #langBtn .t,html[data-lang=ta] #langBtn .e{opacity:.5}
 
 <script>
 /* ---------- the scroll story ----------
-   Eight beats, 10 timeline units apart. At every beat the screen is a finished, readable page; a short
+   Nine beats, 10 timeline units apart. At every beat the screen is a finished, readable page; a short
    swipe glides to the next beat (snap). Scenes arrive by fading up while sliding or zooming into place,
    never hard cuts, while the picture underneath drifts slowly for depth. */
 (function () {
@@ -440,7 +437,7 @@ html[data-lang=en] #langBtn .t,html[data-lang=ta] #langBtn .e{opacity:.5}
   if (!g || !ST || reduce) return;
   g.registerPlugin(ST); ST.config({ ignoreMobileResize: true });
   root.classList.add('anim');
-  var fx = { boost: 0 };
+  var fx = { boost: 0 }, LAST = 8;
 
   function show(sel, at, dur, each) { tl.fromTo(sel, { autoAlpha: 0, y: 34 }, { autoAlpha: 1, y: 0, duration: dur, stagger: each == null ? 0.5 : each, ease: 'power2.out', immediateRender: true }, at); }
   function hide(sel, at, dur) { tl.to(sel, { autoAlpha: 0, y: -26, duration: dur, stagger: 0.15, ease: 'power2.in' }, at); }
@@ -450,72 +447,105 @@ html[data-lang=en] #langBtn .t,html[data-lang=ta] #langBtn .e{opacity:.5}
   function reveal(id, at, dur, from, kind) {
     var f = Object.assign({ autoAlpha: 0 }, FROM[kind || 'bloom']);
     tl.fromTo(id, f, { autoAlpha: 1, xPercent: 0, yPercent: 0, scale: 1, duration: dur, ease: 'power2.inOut', immediateRender: true }, at);
-    tl.fromTo(id + ' .bg', { scale: from || 1.12 }, { scale: 1, duration: Math.min(dur + 6, 70 - at), ease: 'power1.out' }, at);
+    tl.fromTo(id + ' .bg', { scale: from || 1.12 }, { scale: 1, duration: Math.min(dur + 6, 80 - at), ease: 'power1.out' }, at);
   }
   function drift(prev, at, dur) { tl.to(prev + ' .bg', { scale: 1.07, duration: dur, ease: 'none' }, at); }
 
   var tl = g.timeline({
     defaults: { ease: 'none' },
     scrollTrigger: {
-      trigger: '.stage', start: 'top top', end: function () { return '+=' + Math.round(window.innerHeight * 6); },
-      pin: true, anticipatePin: 1, scrub: 0.8,
-      snap: { snapTo: 'labelsDirectional', duration: { min: 1.2, max: 2.2 }, delay: 0.08, ease: 'sine.inOut' },
+      trigger: '.stage', start: 'top top', end: function () { return '+=' + Math.round(window.innerHeight * 7); },
+      pin: true, anticipatePin: 1, scrub: 0.6,
+      snap: { snapTo: 'labelsDirectional', duration: { min: 1.4, max: 2.4 }, delay: 0.1, ease: 'sine.inOut', inertia: false },
       invalidateOnRefresh: true,
       onUpdate: function (s) { g.set('.prog', { scaleX: s.progress }); fx.boost = Math.min(4, Math.abs(s.getVelocity()) / 900); }
     }
   });
-  for (var i = 0; i <= 7; i++) tl.addLabel('b' + i, i * 10);
+  for (var i = 0; i <= LAST; i++) tl.addLabel('b' + i, i * 10);
 
-  // 0 → 1  doors  →  altar   (soft wipe up)
+  // 0 → 1  doors  →  altar
   hide('.sc0 .rv', 0, 3); drift('#s0', 0, 12);
   reveal('#s1', 1, 9, 1.12, 'up');
   show('.sc1 .rv', 6.5, 2.5, 0.6);
 
-  // 1 → 2  altar  →  floral page   (bloom)
+  // 1 → 2  altar  →  floral page, the groom
   hide('.sc1 .rv', 10, 2.5); drift('#s1', 10, 12);
   reveal('#s2', 11, 9, 1.08, 'bloom');
-  show('.sc2 .rv', 16.5, 2.5, 0.8);
+  show('.sc2 .cA .rv', 16.5, 3);
 
-  // 2 → 3  floral  →  candle aisle   (soft wipe down)
-  hide('.sc2 .rv', 20, 2.5);
-  reveal('#s3', 21, 9, 1.14, 'down');
-  show('.sc3 .rv', 26.5, 2.5, 0.6);
+  // 2 → 3  the bride (same floral picture, new card)
+  hide('.sc2 .cA .rv', 20, 2.5);
+  show('.sc2 .cB .rv', 24.5, 3);
 
-  // 3 → 4  aisle  →  rings and date   (bloom)
-  hide('.sc3 .rv', 30, 2.5); drift('#s3', 30, 12);
-  reveal('#s4', 31, 9, 1.1, 'bloom');
-  show('.sc4 .rb', 36.5, 3.5);
+  // 3 → 4  floral  →  candle aisle
+  hide('.sc2 .cB .rv', 30, 2.5);
+  reveal('#s3', 31, 9, 1.14, 'down');
+  show('.sc3 .rv', 36.5, 2.5, 0.6);
 
-  // 4 → 5  rings  →  watercolor venue   (soft wipe right)
-  hide('.sc4 .rb', 40, 2.5); drift('#s4', 40, 12);
-  reveal('#s5', 41, 9, 1, 'right');
-  tl.fromTo('.sc5 .church', { y: 60, scale: 0.9, autoAlpha: 0 }, { y: 0, scale: 1, autoAlpha: 1, duration: 8, ease: 'power2.out', immediateRender: true }, 42);
-  show('.sc5 .rv', 46, 2.5, 0.35);
+  // 4 → 5  aisle  →  rings and date
+  hide('.sc3 .rv', 40, 2.5); drift('#s3', 40, 12);
+  reveal('#s4', 41, 9, 1.1, 'bloom');
+  show('.sc4 .rb', 46.5, 3.5);
 
-  // 5 → 6  venue  →  procession   (soft wipe up)
-  hide('.sc5 .rv', 50, 2.5);
-  tl.to('.sc5 .church', { y: -30, autoAlpha: 0, duration: 4, ease: 'power1.in' }, 50);
-  reveal('#s6', 51, 9, 1.12, 'up');
-  show('.sc6 .rb', 56.5, 3.5);
+  // 5 → 6  rings  →  watercolor venue
+  hide('.sc4 .rb', 50, 2.5); drift('#s4', 50, 12);
+  reveal('#s5', 51, 9, 1, 'right');
+  tl.fromTo('.sc5 .church', { y: 60, scale: 0.9, autoAlpha: 0 }, { y: 0, scale: 1, autoAlpha: 1, duration: 8, ease: 'power2.out', immediateRender: true }, 52);
+  show('.sc5 .rv', 56, 2.5, 0.35);
 
-  // 6 → 7  procession  →  altar frame   (bloom)
-  hide('.sc6 .rb', 60, 2.5); drift('#s6', 60, 12);
-  reveal('#s7', 61, 9, 1.08, 'bloom');
-  show('.sc7 .rb', 66.5, 3.2);
-  tl.to('#fx', { opacity: 0.12, duration: 3 }, 55);
-  tl.to({}, { duration: 0 }, 70);
+  // 6 → 7  venue  →  procession
+  hide('.sc5 .rv', 60, 2.5);
+  tl.to('.sc5 .church', { y: -30, autoAlpha: 0, duration: 4, ease: 'power1.in' }, 60);
+  reveal('#s6', 61, 9, 1.12, 'up');
+  show('.sc6 .rb', 66.5, 3.5);
 
-  document.getElementById('cue').addEventListener('click', function () {
-    var o = { y: window.pageYOffset };
-    g.to(o, { y: o.y + 80, duration: 0.25, ease: 'power1.out', onUpdate: function () { window.scrollTo(0, o.y); } });
+  // 7 → 8  procession  →  altar frame
+  hide('.sc6 .rb', 70, 2.5); drift('#s6', 70, 12);
+  reveal('#s7', 71, 9, 1.08, 'bloom');
+  show('.sc7 .rb', 76.5, 3.2);
+  tl.to('#fx', { opacity: 0.12, duration: 3 }, 65);
+  tl.to({}, { duration: 0 }, 80);
+
+  // One gesture = one page. Wheel, swipe, arrow keys and the "scroll" button all glide to the next page
+  // over the same fixed time, so a hard flick can never skip ahead or rush through the story.
+  var cur = 0, busy = false, enabled = false, lockUntil = 0, DUR = 2.0;
+  function here() { return Math.max(0, Math.min(LAST, Math.round(tl.scrollTrigger.progress * tl.duration() / 10))); }
+  function goBeat(n) {
+    n = Math.max(0, Math.min(LAST, n));
+    if (busy) return;
+    cur = here(); if (n === cur) return;
+    busy = true;
+    var y = tl.scrollTrigger.labelToScroll('b' + n), o = { y: window.pageYOffset };
+    g.to(o, { y: y, duration: DUR, ease: 'power2.inOut', onUpdate: function () { window.scrollTo(0, o.y); },
+      onComplete: function () { window.scrollTo(0, y); cur = n; lockUntil = Date.now() + 450; busy = false; } });
+  }
+  function step(d) { if (enabled && !busy && Date.now() > lockUntil) goBeat(here() + d); }
+  window.addEventListener('wheel', function (e) {
+    if (!enabled) return; e.preventDefault();
+    if (Math.abs(e.deltaY) > 6) step(e.deltaY > 0 ? 1 : -1);
+  }, { passive: false });
+  var ty = null, tx = null;
+  window.addEventListener('touchstart', function (e) { if (e.touches.length === 1) { ty = e.touches[0].clientY; tx = e.touches[0].clientX; } }, { passive: true });
+  window.addEventListener('touchmove', function (e) { if (enabled && ty !== null) e.preventDefault(); }, { passive: false });
+  window.addEventListener('touchend', function (e) {
+    if (ty === null || !e.changedTouches.length) return;
+    var dy = ty - e.changedTouches[0].clientY, dx = tx - e.changedTouches[0].clientX; ty = null;
+    if (Math.abs(dy) > 34 && Math.abs(dy) > Math.abs(dx)) step(dy > 0 ? 1 : -1);
+  }, { passive: true });
+  window.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowDown' || k === 'PageDown' || k === ' ') { e.preventDefault(); step(1); }
+    else if (k === 'ArrowUp' || k === 'PageUp') { e.preventDefault(); step(-1); }
   });
+  document.getElementById('cue').addEventListener('click', function () { step(1); });
+  window.__enablePaging = function () { enabled = true; };
 
   // intro after the doors open
   g.set('.sc0 .copy, .sc0 .cuew', { opacity: 0 });
   var played = false;
   window.__intro = function () {
     if (played) return; played = true;
-    var it = g.timeline({ delay: 0.5 });
+    window.__enablePaging(); var it = g.timeline({ delay: 0.5 });
     it.fromTo('.sc0 .bg', { scale: 1.18 }, { scale: 1, duration: 3.2, ease: 'power2.out' }, 0)
       .to('.sc0 .copy', { opacity: 1, duration: 1.2 }, 0.9)
       .from('.sc0 .cross', { y: 16, opacity: 0, duration: 1, ease: 'expo.out' }, 1)

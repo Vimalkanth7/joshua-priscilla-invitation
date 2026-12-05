@@ -98,15 +98,16 @@ html[data-lang=ta] .names .en{display:none}
 /* ---------- 2 · the floral page : parents ---------- */
 .sc2{background:#fff;color:var(--ink)}
 .sc2 .bg{object-position:50% 40%}
-.sc2 .copy{top:30.5%;height:24%;padding:0 6cqw;justify-content:center}
-.sc2 .blk{width:100%;display:flex;flex-direction:column;align-items:center;gap:1.4cqw;background:rgba(255,255,255,.93);border:1px solid rgba(184,145,63,.5);border-radius:5cqw;padding:4.6cqw 5cqw 4.2cqw;box-shadow:0 12px 32px rgba(90,70,30,.2)}
-.sc2 .nmb{margin:0;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:6.6cqw;line-height:1.1;color:var(--navy)}
+.sc2 .copy{top:19%;height:66%;padding:0 5cqw;justify-content:center;gap:1.4cqw}
+.sc2 .blk{width:100%;display:flex;flex-direction:column;align-items:center;gap:1cqw;background:rgba(255,255,255,.93);border:1px solid rgba(184,145,63,.5);border-radius:4.4cqw;padding:3.4cqw 4cqw 3.2cqw;box-shadow:0 12px 32px rgba(90,70,30,.2)}
+.sc2 .nmb{margin:0;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:5.8cqw;line-height:1.1;color:var(--navy)}
 .sc2 .nmb small{font:700 3.3cqw/1 Jost,sans-serif;letter-spacing:.14em;color:var(--gold-dk);margin-left:1.2cqw}
 .sc2 .job{margin:0;font:600 3.4cqw/1.35 Jost,sans-serif;color:#4A3E2E}
-.sc2 .par{margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:4.7cqw;line-height:1.25;color:#2A2118}
-.sc2 .wth{margin:0;font-family:'Pinyon Script',cursive;font-size:8.6cqw;line-height:1;color:var(--gold-dk)}
-.sc2 .ta.par{font-style:normal;font-size:3.5cqw;line-height:1.6;font-weight:600;color:#1F1810}
-.sc2 .ta.nmb{font-size:5.4cqw;font-weight:700;line-height:1.3}
+.sc2 .par{margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:4.2cqw;line-height:1.25;color:#2A2118}
+.sc2 .wth{margin:0;font-family:'Pinyon Script',cursive;font-size:8cqw;line-height:1;color:var(--gold-dk);text-shadow:0 0 3cqw #fff,0 0 1.4cqw #fff}
+.sc2 .wth.ta{font-family:'Noto Serif Tamil',serif;font-size:4.6cqw;font-weight:700}
+.sc2 .ta.par{font-style:normal;font-size:3.05cqw;line-height:1.5;font-weight:600;color:#1F1810}
+.sc2 .ta.nmb{font-size:4.8cqw;font-weight:700;line-height:1.25}
 .sc2 .ta.nmb small{font-size:3.3cqw}
 
 /* ---------- 3 · the candle aisle : verse ---------- */
@@ -287,9 +288,9 @@ html[data-lang=en] #langBtn .t,html[data-lang=ta] #langBtn .e{opacity:.5}
       <p class="job en">HR – Pricol Corporate Services</p>
       <p class="par en">S/o. (Late) E. Dennis Joy &amp; Mrs. D. Angel Joy, Udumalpet.</p>
       <p class="par ta">உடுமலை வட்டம், கௌஸ் காலனி,<br>(லேட்) எட்வர்ட் – திருமதி. பவுலினா அவர்களின் மகன்வழிப் பேரனும்,<br>(லேட்) அனந்தராஜ் – திருமதி. ஜோசப்பின் அவர்களின் மகள்வழிப் பேரனும்,<br>(லேட்) E. டென்னிஸ் ஜாய் – திருமதி. D. ஏஞ்சல் ஜாய் அவர்களின் புதல்வனுமான திருநிறைச்செல்வன்</p>
-    </div></div>
-    <div class="copy cB"><div class="blk rv">
-      <p class="wth en">with</p>
+    </div>
+      <p class="wth en rv">with</p><p class="wth ta rv">உடன்</p>
+      <div class="blk rv">
       <p class="nmb en">D. Priscilla Mary<small>BPT.,</small></p><p class="nmb ta">D. பிரிஸ்ஸில்லா மேரி <small>BPT.,</small></p>
       <p class="par en">D/o. Mr. J. Dominic Savio &amp; Mrs. A. Nagomi, Amaravathi Nagar.</p>
       <p class="par ta">உடுமலை வட்டம், அமராவதி நகர்,<br>(லேட்) ஜோசப் – சகாயமேரி அவர்களின் மகன்வழிப் பேத்தியும்,<br>திருவாளர். ஆறுமுகம் – வள்ளியம்மாள் அவர்களின் மகள்வழிப் பேத்தியும்,<br>திரு. J. தோமினிக் சாவியோ – திருமதி. A. நகோமி அவர்களின் புதல்வியுமான திருவளர்ச்செல்வி</p>
@@ -427,7 +428,7 @@ html[data-lang=en] #langBtn .t,html[data-lang=ta] #langBtn .e{opacity:.5}
 
 <script>
 /* ---------- the scroll story ----------
-   Nine beats, 10 timeline units apart. At every beat the screen is a finished, readable page; a short
+   Eight beats, 10 timeline units apart. At every beat the screen is a finished, readable page; a short
    swipe glides to the next beat (snap). Scenes arrive by fading up while sliding or zooming into place,
    never hard cuts, while the picture underneath drifts slowly for depth. */
 (function () {
@@ -437,7 +438,7 @@ html[data-lang=en] #langBtn .t,html[data-lang=ta] #langBtn .e{opacity:.5}
   if (!g || !ST || reduce) return;
   g.registerPlugin(ST); ST.config({ ignoreMobileResize: true });
   root.classList.add('anim');
-  var fx = { boost: 0 }, LAST = 8;
+  var fx = { boost: 0 }, LAST = 7;
 
   function show(sel, at, dur, each) { tl.fromTo(sel, { autoAlpha: 0, y: 34 }, { autoAlpha: 1, y: 0, duration: dur, stagger: each == null ? 0.5 : each, ease: 'power2.out', immediateRender: true }, at); }
   function hide(sel, at, dur) { tl.to(sel, { autoAlpha: 0, y: -26, duration: dur, stagger: 0.15, ease: 'power2.in' }, at); }
@@ -447,14 +448,14 @@ html[data-lang=en] #langBtn .t,html[data-lang=ta] #langBtn .e{opacity:.5}
   function reveal(id, at, dur, from, kind) {
     var f = Object.assign({ autoAlpha: 0 }, FROM[kind || 'bloom']);
     tl.fromTo(id, f, { autoAlpha: 1, xPercent: 0, yPercent: 0, scale: 1, duration: dur, ease: 'power2.inOut', immediateRender: true }, at);
-    tl.fromTo(id + ' .bg', { scale: from || 1.12 }, { scale: 1, duration: Math.min(dur + 6, 80 - at), ease: 'power1.out' }, at);
+    tl.fromTo(id + ' .bg', { scale: from || 1.12 }, { scale: 1, duration: Math.min(dur + 6, 70 - at), ease: 'power1.out' }, at);
   }
   function drift(prev, at, dur) { tl.to(prev + ' .bg', { scale: 1.07, duration: dur, ease: 'none' }, at); }
 
   var tl = g.timeline({
     defaults: { ease: 'none' },
     scrollTrigger: {
-      trigger: '.stage', start: 'top top', end: function () { return '+=' + Math.round(window.innerHeight * 7); },
+      trigger: '.stage', start: 'top top', end: function () { return '+=' + Math.round(window.innerHeight * 6); },
       pin: true, anticipatePin: 1, scrub: 0.6,
       snap: { snapTo: 'labelsDirectional', duration: { min: 1.4, max: 2.4 }, delay: 0.1, ease: 'sine.inOut', inertia: false },
       invalidateOnRefresh: true,
@@ -471,40 +472,36 @@ html[data-lang=en] #langBtn .t,html[data-lang=ta] #langBtn .e{opacity:.5}
   // 1 → 2  altar  →  floral page, the groom
   hide('.sc1 .rv', 10, 2.5); drift('#s1', 10, 12);
   reveal('#s2', 11, 9, 1.08, 'bloom');
-  show('.sc2 .cA .rv', 16.5, 3);
+  show('.sc2 .cA .rv', 15, 3, 0.5);
 
-  // 2 → 3  the bride (same floral picture, new card)
+  // 2 → 3  floral  →  candle aisle
   hide('.sc2 .cA .rv', 20, 2.5);
-  show('.sc2 .cB .rv', 24.5, 3);
+  reveal('#s3', 21, 9, 1.14, 'down');
+  show('.sc3 .rv', 26.5, 2.5, 0.6);
 
-  // 3 → 4  floral  →  candle aisle
-  hide('.sc2 .cB .rv', 30, 2.5);
-  reveal('#s3', 31, 9, 1.14, 'down');
-  show('.sc3 .rv', 36.5, 2.5, 0.6);
+  // 3 → 4  aisle  →  rings and date
+  hide('.sc3 .rv', 30, 2.5); drift('#s3', 30, 12);
+  reveal('#s4', 31, 9, 1.1, 'bloom');
+  show('.sc4 .rb', 36.5, 3.5);
 
-  // 4 → 5  aisle  →  rings and date
-  hide('.sc3 .rv', 40, 2.5); drift('#s3', 40, 12);
-  reveal('#s4', 41, 9, 1.1, 'bloom');
-  show('.sc4 .rb', 46.5, 3.5);
+  // 4 → 5  rings  →  watercolor venue
+  hide('.sc4 .rb', 40, 2.5); drift('#s4', 40, 12);
+  reveal('#s5', 41, 9, 1, 'right');
+  tl.fromTo('.sc5 .church', { y: 60, scale: 0.9, autoAlpha: 0 }, { y: 0, scale: 1, autoAlpha: 1, duration: 8, ease: 'power2.out', immediateRender: true }, 42);
+  show('.sc5 .rv', 46, 2.5, 0.35);
 
-  // 5 → 6  rings  →  watercolor venue
-  hide('.sc4 .rb', 50, 2.5); drift('#s4', 50, 12);
-  reveal('#s5', 51, 9, 1, 'right');
-  tl.fromTo('.sc5 .church', { y: 60, scale: 0.9, autoAlpha: 0 }, { y: 0, scale: 1, autoAlpha: 1, duration: 8, ease: 'power2.out', immediateRender: true }, 52);
-  show('.sc5 .rv', 56, 2.5, 0.35);
+  // 5 → 6  venue  →  procession
+  hide('.sc5 .rv', 50, 2.5);
+  tl.to('.sc5 .church', { y: -30, autoAlpha: 0, duration: 4, ease: 'power1.in' }, 50);
+  reveal('#s6', 51, 9, 1.12, 'up');
+  show('.sc6 .rb', 56.5, 3.5);
 
-  // 6 → 7  venue  →  procession
-  hide('.sc5 .rv', 60, 2.5);
-  tl.to('.sc5 .church', { y: -30, autoAlpha: 0, duration: 4, ease: 'power1.in' }, 60);
-  reveal('#s6', 61, 9, 1.12, 'up');
-  show('.sc6 .rb', 66.5, 3.5);
-
-  // 7 → 8  procession  →  altar frame
-  hide('.sc6 .rb', 70, 2.5); drift('#s6', 70, 12);
-  reveal('#s7', 71, 9, 1.08, 'bloom');
-  show('.sc7 .rb', 76.5, 3.2);
-  tl.to('#fx', { opacity: 0.12, duration: 3 }, 65);
-  tl.to({}, { duration: 0 }, 80);
+  // 6 → 7  procession  →  altar frame
+  hide('.sc6 .rb', 60, 2.5); drift('#s6', 60, 12);
+  reveal('#s7', 61, 9, 1.08, 'bloom');
+  show('.sc7 .rb', 66.5, 3.2);
+  tl.to('#fx', { opacity: 0.12, duration: 3 }, 55);
+  tl.to({}, { duration: 0 }, 70);
 
   // One gesture = one page. Wheel, swipe, arrow keys and the "scroll" button all glide to the next page
   // over the same fixed time, so a hard flick can never skip ahead or rush through the story.

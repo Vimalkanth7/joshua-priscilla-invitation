@@ -1,0 +1,42 @@
+{
+ "gate": {
+  "top": 0.113,
+  "h": 0.7488,
+  "canvasAspect": 0.42
+ },
+ "doors": {
+  "top": 0.148,
+  "h": 0.6298,
+  "canvasAspect": 0.42
+ },
+ "altar": {
+  "top": 0.0526,
+  "h": 0.4742,
+  "canvasAspect": 0.42
+ },
+ "aisle": {
+  "top": 0.1141,
+  "h": 0.7464,
+  "canvasAspect": 0.42
+ },
+ "rings": {
+  "top": 0.2199,
+  "h": 0.6334,
+  "canvasAspect": 0.42
+ },
+ "procession": {
+  "top": 0.1665,
+  "h": 0.63,
+  "canvasAspect": 0.42
+ },
+ "floral": {
+  "top": 0.1014,
+  "h": 0.7467,
+  "canvasAspect": 0.42
+ },
+ "frame": {
+  "top": 0.1851,
+  "h": 0.63,
+  "canvasAspect": 0.42
+ }
+}
